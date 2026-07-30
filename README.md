@@ -9,7 +9,7 @@ My main tech stack is Python, pandas, numpy, matplotlib, scikit-learn. Also I lo
 
 
 ## 🌱 Tools
-Main: Python, pandas, numpy, matplotlib, scikit-learn, seaborn. 
+Main: Python, pandas, numpy, matplotlib, scikit-learn. 
 
 Automatization: n8n and LangFlow.
 
