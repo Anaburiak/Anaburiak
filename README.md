@@ -1,19 +1,40 @@
-## Hi there 👋
-I'm Ana, a ML-engineer based in Russia.
+# Hi there! 👋
 
-I put my heart and soul into my projects to make them effective and automate the boring stuff.
+I'm an aspiring **ML Engineer** and Python developer interested in building practical AI-powered applications.
 
-My main tech stack is Python, pandas, numpy, matplotlib, scikit-learn, pytorch. Also I love low-code/no-code tools like n8n and LangFlow.
+I enjoy solving real-world problems through software development, machine learning, and automation.
 
-🔭 At the moment I'm working on an AI agent to upgrade educational process.
+### 🛠 Tech Stack
 
+**Languages:** Python, SQL
+<!-- C++ -->
 
-## 🌱 Tools
-Main: Python, pandas, numpy, matplotlib, scikit-learn, pytorch. 
+**Data Science & ML:** NumPy, Pandas, Matplotlib, Scikit-learn, PyTorch
 
-Automatization: n8n and LangFlow.
+**Backend:** FastAPI, REST APIs
 
-Currentlly learning: RAG, Qdrant, Docker, Fast API
+**Tools:** Git, Docker, n8n, LangFlow
+
+### 🚀 What I'm Working On
+
+- Building AI-powered applications and autonomous agents.
+- Exploring Retrieval-Augmented Generation (RAG) and knowledge graphs.
+- Learning backend development and ML deployment.
+- Improving my software engineering and algorithmic skills.
+
+### 📌 Featured Projects
+
+- **AI Homework Grading System** — an AI-powered assignment evaluation workflow.
+- **Compute Green Analytics** — predicting data center resource consumption and environmental impact.
+- **AI Agent Chess Trainer** — an AI-powered chess training project.
+
+### 📚 Currently Learning
+
+MLOps, Docker, FastAPI, RAG, PostgreSQL, and Machine Learning Engineering.
+
+### 📫 Contact
+
+Feel free to reach out if you'd like to collaborate or discuss interesting projects!
 
 <!--
 **Anaburiak/Anaburiak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
